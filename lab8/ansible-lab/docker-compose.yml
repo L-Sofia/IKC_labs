@@ -1,0 +1,19 @@
+services:
+  lb01:
+    build: .
+    container_name: lb01
+    ports:
+      - "2221:22"
+      - "8080:80"
+
+  app01:
+    build: .
+    container_name: app01
+    ports:
+      - "2222:22"
+
+  app02:
+    build: .
+    container_name: app02
+    ports:
+      - "2223:22"
